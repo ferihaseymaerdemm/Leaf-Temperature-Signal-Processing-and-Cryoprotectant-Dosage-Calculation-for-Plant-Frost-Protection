@@ -1,6 +1,6 @@
 # Leaf Temperature Signal Processing and Cryoprotectant Dosage Calculation for Plant Frost Protection
 
-INF112 – MBG624 Python Term Project \| Project Team 0
+INF112 – MBG624 Python Term Project \| Project Team 6
 
 ## Project Overview
 

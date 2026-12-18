@@ -1,1 +1,0 @@
-# Leaf-Temperature-Signal-Processing-and-Cryoprotectant-Dosage-Calculation-for-Plant-Frost-Protection

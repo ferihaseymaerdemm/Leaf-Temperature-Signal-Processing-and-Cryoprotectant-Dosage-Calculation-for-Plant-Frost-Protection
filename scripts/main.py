@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-INF112 - MBG624 Term Project (Project Team 0)
+INF112 - MBG624 Term Project (Project Team 6)
 Project Title: Leaf Temperature Signal Processing and Cryoprotectant Dosage Calculation for Plant Frost Protection
 Team Members: Rabia Eraslan, Feriha Şeyma Erdem, Ayşe Cemre Filiz, Elif Gök, Rümeysa Gücün
 """

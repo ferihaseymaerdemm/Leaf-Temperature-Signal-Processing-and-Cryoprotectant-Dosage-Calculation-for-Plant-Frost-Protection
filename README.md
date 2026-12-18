@@ -70,7 +70,7 @@ The algorithm records transitions into intervention states to identify applicati
 
 ### Module 5 – Visualization
 
-[Module 5](scripts/module5%20%281%29.py) uses Matplotlib to create a three-panel dashboard showing raw and filtered temperatures, cooling rate and its critical threshold, and modeled freezing limits with intervention timestamps.
+[Module 5](scripts/modul5_visualization.py) uses Matplotlib to create a three-panel dashboard showing raw and filtered temperatures, cooling rate and its critical threshold, and modeled freezing limits with intervention timestamps.
 
 ## Python Libraries
 
@@ -80,9 +80,8 @@ The algorithm records transitions into intervention states to identify applicati
 
 ## Repository Structure
 
-- `scripts/`: individual modules and combined script.
-- `main.py (1) 2.py`: combined executable Python pipeline in the repository root.
-- `İnf kodlar.ipynb`: Jupyter notebook.
+- `scripts/`: individual modules and combined script (`main.py`).
+- `simulated_frost_data.csv`: generated synthetic dataset.
 - `requirements.txt`: Python dependencies.
 - `frost_protection_dashboard.png`: dashboard output.
 - `results_output.md`: recorded program output.
@@ -93,34 +92,4 @@ Download the repository using **Code → Download ZIP**, extract it, and open a 
 
 ``` bash
 python -m pip install -r requirements.txt
-python "main.py (1) 2.py"
-```
-
-The script generates the synthetic dataset, executes all five modules, prints the results, and saves `frost_protection_dashboard.png` in the working directory.
-
-## Results
-
-- [Program output](results_output.md)
-- [Three-panel dashboard](frost_protection_dashboard.png)
-
-## Limitations
-
-The dataset is simulated and the thresholds are model assumptions. The low-pass filter may attenuate short freezing peaks. Forward-backward filtering uses the full signal and is therefore an offline method rather than a real-time warning system. The concentration model does not account for plant-specific responses, solute toxicity, non-ideal solution behavior or actual spray volume. Experimental validation is required.
-
-## AI Usage
-
-ChatGPT was used to assist with separating and documenting Module 2 from the existing group code and preparing this README. Gemini was also used during group discussions about repository organization. The final report should document any additional AI assistance, the affected project components and the verification steps actually performed by each member.
-
-## Project Team
-
-- Feriha Şeyma Erdem
-- Ayşe Cemre Filiz
-- Rümeysa Gücün
-- Elif Gök
-- Rabia Eraslan
-
-## Software Documentation
-
-- [NumPy](https://numpy.org/doc/)
-- [SciPy Signal Processing](https://docs.scipy.org/doc/scipy/reference/signal.html)
-- [Matplotlib](https://matplotlib.org/stable/)
+python scripts/main.py
